@@ -1,0 +1,20 @@
+{
+    "name": "cbtis134/vinculacion",
+    "description": "Sistema de seguimiento de Servicio Social, Prácticas Profesionales y Encuesta de Egresados - CBTis 134",
+    "type": "project",
+    "license": "proprietary",
+    "require": {
+        "php": ">=8.1",
+        "ext-pdo": "*",
+        "ext-mbstring": "*",
+        "phpoffice/phpword": "^1.2",
+        "phpoffice/phpspreadsheet": "^2.0 || ^3.0 || ^4.0 || ^5.0",
+        "phpmailer/phpmailer": "^6.9 || ^7.0",
+        "setasign/fpdf": "^1.8"
+    },
+    "autoload": {
+        "psr-4": { "App\\": "app/" },
+        "files": [ "app/Helpers/helpers.php" ]
+    },
+    "config": { "optimize-autoloader": true, "sort-packages": true }
+}
